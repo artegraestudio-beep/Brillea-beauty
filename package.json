@@ -1,0 +1,15 @@
+{
+  "name": "brillea-beauty",
+  "private": true,
+  "type": "module",
+  "description": "BRILLÉA BEAUTY — tienda estática de maquillaje para GitHub Pages.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build:assets": "node scripts/make-assets.mjs",
+    "build:pages": "node scripts/render-pages.mjs",
+    "check": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,17 @@
+# Proyecto sin vincular. Los pasos están en docs/CONFIGURACION.md.
+# project_id se rellena al ejecutar: supabase link --project-ref TU_REF
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.track-order]
+verify_jwt = false
+
+[functions.checkout-status]
+verify_jwt = false
+
+[functions.transfer-order]
+verify_jwt = true

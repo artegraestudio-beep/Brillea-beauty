@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /pages/checkout.html
+Disallow: /pages/carrito.html
+Disallow: /pages/seguimiento.html
+
+Sitemap: https://artegraestudio-beep.github.io/Brillea-beauty/sitemap.xml

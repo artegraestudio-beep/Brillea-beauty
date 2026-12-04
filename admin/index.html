@@ -1,0 +1,58 @@
+<!-- Panel de gestión. La contraseña no está aquí: entra Supabase Auth.
+     Guía: docs/EDITAR-CON-CHATGPT.md y docs/CONFIGURACION.md -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gestión | BRILLÉA BEAUTY</title>
+<link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+<header>
+  <div>
+    <p>BRILLÉA BEAUTY</p>
+    <h1>Gestión</h1>
+  </div>
+  <div>
+    <a href="../index.html">Ver la tienda</a>
+    <button type="button" id="logout" hidden>Cerrar sesión</button>
+  </div>
+</header>
+<main>
+  <section id="setup" class="panel notice" hidden></section>
+  <section id="login" class="panel" hidden>
+    <h2>Entrar</h2>
+    <p>El acceso usa Supabase Auth. No hay contraseña en este archivo. Si el proyecto no existe, no hay nada que iniciar.</p>
+    <form id="login-form">
+      <label>Correo <input name="email" type="email" autocomplete="username" required></label>
+      <label>Contraseña <input name="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Entrar</button>
+      <p id="login-status" role="status"></p>
+    </form>
+  </section>
+  <section id="app" hidden>
+    <div class="tabs" role="tablist">
+      <button type="button" data-tab="resumen" aria-selected="true">Resumen</button>
+      <button type="button" data-tab="pedidos" aria-selected="false">Pedidos</button>
+      <button type="button" data-tab="productos" aria-selected="false">Productos</button>
+      <button type="button" data-tab="clientes" aria-selected="false">Clientes</button>
+      <button type="button" data-tab="proveedores" aria-selected="false">Proveedores</button>
+      <button type="button" data-tab="promos" aria-selected="false">Promociones</button>
+      <button type="button" data-tab="margen" aria-selected="false">Margen</button>
+      <button type="button" data-tab="config" aria-selected="false">Configuración</button>
+    </div>
+    <section data-panel="resumen" class="panel"></section>
+    <section data-panel="pedidos" class="panel" hidden></section>
+    <section data-panel="productos" class="panel" hidden></section>
+    <section data-panel="clientes" class="panel" hidden></section>
+    <section data-panel="proveedores" class="panel" hidden></section>
+    <section data-panel="promos" class="panel" hidden></section>
+    <section data-panel="margen" class="panel" hidden></section>
+    <section data-panel="config" class="panel" hidden></section>
+  </section>
+</main>
+<script type="module" src="./admin.js"></script>
+</body>
+</html>

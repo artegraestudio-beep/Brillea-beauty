@@ -1,0 +1,35 @@
+{
+  "note": "Los packs están definidos para cuando cada componente tenga precio de venta, envío y verificación legal. Hoy no se venden y no muestran un precio rebajado.",
+  "packs": [
+    {
+      "id": "pack-glow",
+      "name": "Pack Glow",
+      "slug": "pack-glow",
+      "summary": "Brillo y colorete para un look luminoso, cuando ambos puedan venderse.",
+      "productIds": ["BB001", "BB003"],
+      "discountPercent": 0,
+      "enabled": false,
+      "reasonDisabled": "Falta el precio de venta y el envío de los dos productos. No se publica un descuento."
+    },
+    {
+      "id": "pack-essential",
+      "name": "Pack Essential Beauty",
+      "slug": "pack-essential",
+      "summary": "Brillo transparente, perfilador y esponja con brocha.",
+      "productIds": ["BB002", "BB005", "BB006"],
+      "discountPercent": 0,
+      "enabled": false,
+      "reasonDisabled": "Falta el precio de venta y el envío. No se publica un descuento."
+    },
+    {
+      "id": "pack-full",
+      "name": "Pack Full Makeup",
+      "slug": "pack-full",
+      "summary": "El conjunto de maquillaje investigado, sin las toallitas ni el desmaquillante líquido.",
+      "productIds": ["BB001", "BB003", "BB004", "BB005"],
+      "discountPercent": 0,
+      "enabled": false,
+      "reasonDisabled": "Falta el precio de venta y el envío. No se publica un descuento."
+    }
+  ]
+}

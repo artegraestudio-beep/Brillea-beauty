@@ -1,0 +1,34 @@
+/* Estilos del panel, distintos de la tienda. */
+:root {
+  --ink: #241c28;
+  --paper: #f4f0f2;
+  --panel: #fff;
+  --line: #e4dbe3;
+  --lilac: #6d547c;
+  --danger: #7a3140;
+  --ok: #24543c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+header, main { width: min(1100px, calc(100% - 1.5rem)); margin: 0 auto; }
+header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem 0; }
+h1 { font-family: Georgia, serif; font-size: 1.8rem; font-weight: 500; margin: 0; }
+a { color: var(--lilac); }
+button, input, select, textarea { font: inherit; }
+button, .button { border: 0; background: var(--ink); color: white; border-radius: 999px; padding: 0.55rem 0.9rem; cursor: pointer; }
+button.quiet { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+button:disabled { opacity: 0.5; }
+.tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; margin: 0.6rem 0 1rem; }
+.tabs button[aria-selected="true"] { background: var(--lilac); }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; margin-bottom: 0.8rem; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+.metric b { display: block; font-family: Georgia, serif; font-size: 1.4rem; font-weight: 500; }
+label { display: grid; gap: 0.25rem; margin-bottom: 0.6rem; }
+input, select, textarea { border: 1px solid var(--line); border-radius: 10px; padding: 0.55rem 0.7rem; }
+table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 0.45rem; vertical-align: top; }
+.notice { background: #fff6f4; border: 1px solid #f0d5d8; color: var(--danger); border-radius: 12px; padding: 0.8rem; }
+.ok { color: var(--ok); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+@media (max-width: 800px) { .metrics, .grid-2 { grid-template-columns: 1fr; } }
+:focus-visible { outline: 3px solid var(--lilac); outline-offset: 2px; }

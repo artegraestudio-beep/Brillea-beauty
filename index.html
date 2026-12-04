@@ -1,59 +1,121 @@
+<!-- BRILLÉA BEAUTY. Puedes editar este archivo y subirlo a GitHub.
+     Guía: docs/EDITAR-CON-CHATGPT.md
+     Productos, precios y variantes: data/products.json (el JavaScript los vuelve a pintar).
+     Datos del titular: data/legal.json, en los textos marcados con data-legal.
+     Colores: assets/css/styles.css, bloque :root. No hay que compilar. -->
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="BRILLÉA BEAUTY — belleza, maquillaje y cuidado personal.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRILLÉA BEAUTY | Tu belleza, tu luz</title>
-<style>
-:root{--ink:#302833;--muted:#776d78;--lav:#e9def1;--lilac:#b99acb;--rose:#f5e8e8;--cream:#fbf8f5;--white:#fff;--line:#eee5ec}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,Arial,sans-serif}
-header{position:sticky;top:0;background:#fffE;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line)}
-.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font-family:Georgia,serif;letter-spacing:3px;font-size:21px}.logo small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--muted);margin-top:4px}
-nav{display:flex;gap:22px}nav a{color:var(--ink);text-decoration:none;font-size:13px}
-button{border:0;cursor:pointer;font:inherit}.cart{background:var(--ink);color:#fff;padding:11px 16px;border-radius:30px}
-.hero{max-width:1180px;margin:26px auto 0;padding:55px 7%;min-height:360px;border-radius:22px;background:linear-gradient(115deg,#f3e8ec 0%,#e9def1 55%,#f8eee8 100%);display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}
-.hero-copy{max-width:520px}.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:10px;color:#80688e}.hero h1{font:clamp(38px,6vw,65px)/1.02 Georgia,serif;margin:15px 0}.hero p{color:#655b67;line-height:1.7;max-width:430px}.cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:30px;margin-top:12px;font-size:13px}
-.hero-art{width:290px;height:260px;flex-shrink:0;border-radius:48% 48% 20px 20px;background:radial-gradient(circle at 50% 35%,#fff 0 12%,#e4cddd 13% 30%,transparent 31%),linear-gradient(145deg,#c7afd4,#f2dfe1);display:grid;place-items:center;font-size:92px;box-shadow:inset 0 0 50px #fff8}
-.wrap{max-width:1180px;margin:0 auto;padding:55px 22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.section-head h2{font:34px Georgia,serif;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:8px 0 0}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px}.filter{padding:9px 15px;border:1px solid var(--line);border-radius:25px;background:#fff;color:var(--muted);font-size:12px}.filter.active{background:var(--ink);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}.product-art{height:190px;display:grid;place-items:center;font-size:64px;background:linear-gradient(145deg,#f2e7ec,#eee5f3)}.product:nth-child(3n) .product-art{background:linear-gradient(145deg,#f7eee5,#eadce9)}.product-info{padding:15px}.tag{font-size:9px;letter-spacing:1px;color:#987fa5;text-transform:uppercase}.product h3{font:18px Georgia,serif;margin:8px 0}.desc{font-size:12px;color:var(--muted);min-height:34px;line-height:1.5}.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:15px}.price{font-weight:700}.add{background:var(--lav);padding:9px 12px;border-radius:20px;font-size:11px;color:var(--ink)}
-.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.promise div{background:#fff;border:1px solid var(--line);padding:22px;border-radius:14px}.promise b{font:19px Georgia,serif}.promise p{font-size:12px;color:var(--muted);line-height:1.6}
-footer{background:#302833;color:#fff;padding:40px 22px;text-align:center}footer p{font-size:12px;color:#d7cbd8;line-height:1.7}.footlogo{font:24px Georgia;letter-spacing:3px}
-.notice{max-width:1180px;margin:16px auto 0;padding:0 22px;color:#80688e;font-size:11px}
-.drawer{position:fixed;inset:0;background:#0006;z-index:10;display:none;justify-content:flex-end}.drawer.open{display:flex}.panel{background:#fff;width:min(420px,100%);padding:25px;overflow:auto}.panel-head{display:flex;justify-content:space-between;align-items:center}.close{font-size:25px;background:none}.cartline{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:15px 0;font-size:13px}.checkout{width:100%;background:var(--ink);color:white;padding:14px;border-radius:25px;margin-top:20px}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.hero-art{width:190px;height:190px;font-size:65px}}
-@media(max-width:520px){.hero{margin:12px 12px 0;padding:32px 24px;min-height:0}.hero-art{display:none}.wrap{padding:40px 15px}.grid{gap:10px}.product-art{height:145px}.section-head h2{font-size:28px}.promise{grid-template-columns:1fr}}
-</style></head>
-<body>
-<header><div class="nav"><div class="logo">BRILLÉA<small>BEAUTY</small></div><nav><a href="#inicio">Inicio</a><a href="#tienda">Tienda</a><a href="#filosofia">Nuestra filosofía</a></nav><button class="cart" onclick="toggleCart()">Bolsa (<span id="count">0</span>)</button></div></header>
-<main id="inicio">
-<section class="hero"><div class="hero-copy"><div class="eyebrow">Belleza que empieza contigo</div><h1>Tu belleza.<br>Tu luz.</h1><p>Descubre pequeños rituales, esenciales de maquillaje y cuidado personal para sentirte bien cada día.</p><a class="cta" href="#tienda">Descubrir colección</a></div><div class="hero-art" aria-hidden="true">✿</div></section>
-<div class="notice">Catálogo de demostración: los productos y precios son ejemplos y no están disponibles para compra todavía.</div>
-<section class="wrap" id="tienda"><div class="section-head"><div><div class="eyebrow">Selección BRILLÉA</div><h2>Favoritos de belleza</h2><p>Una primera selección para definir nuestra tienda.</p></div></div>
-<div class="filters"><button class="filter active" onclick="filter('Todos',this)">Todos</button><button class="filter" onclick="filter('Maquillaje',this)">Maquillaje</button><button class="filter" onclick="filter('Cuidado facial',this)">Cuidado facial</button><button class="filter" onclick="filter('Accesorios',this)">Accesorios</button></div>
-<div class="grid" id="products"></div></section>
-<section class="wrap" id="filosofia"><div class="section-head"><div><div class="eyebrow">Nuestra promesa</div><h2>Un ritual para ti</h2></div></div><div class="promise"><div><b>Selección cuidada</b><p>Productos elegidos por su utilidad, presentación y encaje con nuestra filosofía.</p></div><div><b>Compra transparente</b><p>Información clara sobre precios, composición, entrega y devoluciones antes de comprar.</p></div><div><b>Atención cercana</b><p>Un espacio de belleza con atención al cliente clara y responsable.</p></div></div></section>
+<meta name="description" content="BRILLÉA BEAUTY, maquillaje y cuidado en España. Tienda en lanzamiento controlado: catálogo investigado, sin cobro activo.">
+<link rel="canonical" href="https://artegraestudio-beep.github.io/Brillea-beauty/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#fbf7f4">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="BRILLÉA BEAUTY">
+<meta property="og:title" content="BRILLÉA BEAUTY | Tu belleza, tu luz">
+<meta property="og:description" content="BRILLÉA BEAUTY, maquillaje y cuidado en España. Tienda en lanzamiento controlado: catálogo investigado, sin cobro activo.">
+<meta property="og:url" content="https://artegraestudio-beep.github.io/Brillea-beauty/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://artegraestudio-beep.github.io/Brillea-beauty/assets/icons/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BRILLÉA BEAUTY | Tu belleza, tu luz">
+<meta name="twitter:description" content="BRILLÉA BEAUTY, maquillaje y cuidado en España. Tienda en lanzamiento controlado: catálogo investigado, sin cobro activo.">
+<meta name="twitter:image" content="https://artegraestudio-beep.github.io/Brillea-beauty/assets/icons/og.png">
+<link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body data-root="./" data-page="inicio">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="nav">
+    <a class="logo" href="./index.html">BRILLÉA<small>BEAUTY</small></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menú</button>
+    <nav id="site-nav" aria-label="Principal">
+      <a href="./index.html">Inicio</a>
+      <a href="./pages/catalogo.html">Catálogo</a>
+      <a href="./pages/categorias.html">Categorías</a>
+      <a href="./pages/sobre-nosotros.html">La marca</a>
+      <a href="./pages/faq.html">Ayuda</a>
+    </nav>
+    <a class="bag" href="./pages/carrito.html">Bolsa <span data-cart-count>0</span></a>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div>
+      <p class="eyebrow">Belleza que empieza contigo</p>
+      <h1>Tu belleza.<br>Tu luz.</h1>
+      <p>Descubre pequeños rituales, esenciales de maquillaje y cuidado personal para sentirte bien cada día.</p>
+      <a class="button" href="./pages/catalogo.html">Descubrir colección</a>
+    </div>
+    <div class="hero-art" role="img" aria-label="Motivo floral de BRILLÉA"></div>
+  </section>
+  <div class="page">
+    <p class="notice">Tienda en lanzamiento controlado. El catálogo reúne una investigación con fuentes reales del 4 de diciembre de 2026. No hay precio de venta, stock propio ni reseñas. La compra no está activada.</p>
+    <section>
+      <div class="section-head"><div><p class="eyebrow">Selección BRILLÉA</p><h2>Favoritos en estudio</h2></div></div>
+      <div class="grid" data-featured></div>
+    </section>
+    <section>
+      <div class="section-head"><div><p class="eyebrow">Nuestra promesa</p><h2>Un ritual para ti</h2></div></div>
+      <div class="promise-grid">
+        <article class="promise"><h3>Selección cuidada</h3><p>Productos elegidos por su utilidad, su ligereza y su encaje con la marca. Hoy son candidatos, no un surtido cerrado.</p></article>
+        <article class="promise"><h3>Compra transparente</h3><p>Precio, envío, composición y devoluciones tienen que estar claros antes de cobrar. Mientras falte un dato, no se vende.</p></article>
+        <article class="promise"><h3>Atención cercana</h3><p>Un espacio de belleza con una persona responsable identificada. El titular legal todavía es un marcador.</p></article>
+      </div>
+    </section>
+    <section>
+      <div class="section-head"><div><p class="eyebrow">Packs</p><h2>Ideas de conjunto</h2><p class="meta">Sin precio ni descuento hasta que el coste completo esté comprobado.</p></div></div>
+      <div class="pack-grid" data-packs></div>
+    </section>
+    <p data-promo hidden></p>
+  </div>
 </main>
-<footer><div class="footlogo">BRILLÉA BEAUTY</div><p>Tu belleza, tu luz.<br>España · Unión Europea</p><p>© 2026 BRILLÉA BEAUTY · Tienda en fase de desarrollo</p></footer>
-<div class="drawer" id="drawer" onclick="if(event.target===this)toggleCart()"><div class="panel"><div class="panel-head"><h2>Tu bolsa</h2><button class="close" onclick="toggleCart()">×</button></div><div id="cartitems"></div><p id="total" style="font-weight:bold"></p><button class="checkout" onclick="alert('La compra todavía no está activada. Primero conectaremos proveedor, pagos, envíos y políticas legales.')">Continuar (demo)</button><p style="font-size:11px;color:#776d78">La compra real se activará cuando estén configurados los pagos, proveedores, impuestos, envíos y devoluciones.</p></div></div>
-<script>
-const products=[
-{id:1,name:"Bálsamo labial glow",cat:"Maquillaje",price:8.90,emoji:"💄",desc:"Un esencial diario para labios suaves."},
-{id:2,name:"Sérum hidratante",cat:"Cuidado facial",price:14.90,emoji:"🧴",desc:"Textura ligera para tu rutina facial."},
-{id:3,name:"Brochas esenciales",cat:"Accesorios",price:12.50,emoji:"🖌️",desc:"Un set práctico para tu maquillaje."},
-{id:4,name:"Paleta soft nude",cat:"Maquillaje",price:16.90,emoji:"🎨",desc:"Tonos neutros para looks versátiles."},
-{id:5,name:"Mascarilla facial",cat:"Cuidado facial",price:9.90,emoji:"🫧",desc:"Un momento de cuidado en casa."},
-{id:6,name:"Esponja de maquillaje",cat:"Accesorios",price:5.90,emoji:"🩷",desc:"Aplicación cómoda y uniforme."},
-{id:7,name:"Gloss efecto brillo",cat:"Maquillaje",price:7.90,emoji:"✨",desc:"Acabado luminoso para tus labios."},
-{id:8,name:"Crema de manos",cat:"Cuidado facial",price:6.90,emoji:"🌸",desc:"Un básico para llevar contigo."}
-];
-let cart=[];
-function render(list=products){document.getElementById('products').innerHTML=list.map(p=>`<article class="product"><div class="product-art">${p.emoji}</div><div class="product-info"><div class="tag">${p.cat}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price-row"><span class="price">${p.price.toFixed(2).replace('.',',')} €</span><button class="add" onclick="add(${p.id})">Añadir +</button></div></div></article>`).join('')}
-function filter(cat,btn){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');render(cat==='Todos'?products:products.filter(p=>p.cat===cat))}
-function add(id){cart.push(products.find(p=>p.id===id));document.getElementById('count').textContent=cart.length;renderCart()}
-function renderCart(){document.getElementById('cartitems').innerHTML=cart.length?cart.map((p,i)=>`<div class="cartline"><span>${p.emoji} ${p.name}</span><span>${p.price.toFixed(2)} € <button onclick="removeItem(${i})">×</button></span></div>`).join(''):'<p>Tu bolsa está vacía.</p>';document.getElementById('total').textContent='Total orientativo: '+cart.reduce((s,p)=>s+p.price,0).toFixed(2)+' €'}
-function removeItem(i){cart.splice(i,1);document.getElementById('count').textContent=cart.length;renderCart()}
-function toggleCart(){document.getElementById('drawer').classList.toggle('open');renderCart()}
-render();
-</script></body></html>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"OnlineStore","name":"BRILLÉA BEAUTY","url":"https://artegraestudio-beep.github.io/Brillea-beauty/","description":"Tienda de maquillaje en preparación para España. El cobro no está activo.","currenciesAccepted":"EUR","areaServed":"ES","inLanguage":"es-ES"},{"@type":"WebSite","name":"BRILLÉA BEAUTY","url":"https://artegraestudio-beep.github.io/Brillea-beauty/","potentialAction":{"@type":"SearchAction","target":"https://artegraestudio-beep.github.io/Brillea-beauty/pages/catalogo.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}
+</script>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="logo">BRILLÉA<small>BEAUTY</small></p>
+      <p>Tu belleza, tu luz.<br>España · después, la Unión Europea.<br>© <span data-year>2026</span> BRILLÉA BEAUTY · lanzamiento controlado</p>
+    </div>
+    <div>
+      <p><a href="./pages/envios.html">Envíos</a></p>
+      <p><a href="./pages/devoluciones.html">Devoluciones y desistimiento</a></p>
+      <p><a href="./pages/seguimiento.html">Seguimiento</a></p>
+      <p><a href="./pages/contacto.html">Contacto</a></p>
+    </div>
+    <div>
+      <p><a href="./pages/aviso-legal.html">Aviso legal</a></p>
+      <p><a href="./pages/privacidad.html">Privacidad</a></p>
+      <p><a href="./pages/cookies.html">Cookies</a></p>
+      <p><a href="./pages/terminos.html">Condiciones de venta</a></p>
+      <p><a href="./admin/">Gestión</a></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie" data-cookie hidden>
+  <p>Guardamos la bolsa y la aceptación de este aviso en el almacenamiento de tu navegador. No hay cookies de analítica ni de publicidad. <a href="./pages/cookies.html">Política de cookies</a>.</p>
+  <button class="button" type="button" data-cookie-accept>Entendido</button>
+</div>
+<div class="drawer" data-drawer hidden>
+  <div class="drawer-panel" role="dialog" aria-labelledby="bag-title">
+    <div class="row">
+      <h2 id="bag-title">Tu bolsa</h2>
+      <button class="button button-quiet" type="button" data-close-bag>Cerrar</button>
+    </div>
+    <div data-drawer-items></div>
+    <p class="fine">La bolsa vive solo en este navegador. Guardar un producto no reserva stock ni crea un pedido.</p>
+    <a class="button" href="./pages/carrito.html">Ver la bolsa</a>
+  </div>
+</div>
+<p class="hp" data-live aria-live="polite"></p>
+<script type="module" src="./assets/js/site.js"></script>
+<script type="module" src="./assets/js/home.js"></script>
+</body>
+</html>

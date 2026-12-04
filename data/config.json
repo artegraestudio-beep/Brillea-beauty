@@ -1,0 +1,35 @@
+{
+  "comentario": "Configuración pública. No pongas claves secretas. Guía: docs/EDITAR-CON-CHATGPT.md",
+  "storeName": "BRILLÉA BEAUTY",
+  "tagline": "Tu belleza, tu luz.",
+  "locale": "es-ES",
+  "currency": "EUR",
+  "vatRate": 0.21,
+  "country": "ES",
+  "commerceEnabled": false,
+  "launchMode": true,
+  "launchModeReason": "Faltan el titular legal, la verificación cosmética de cada producto, el coste de envío unitario y las credenciales de pago y de base de datos.",
+  "siteUrl": "https://artegraestudio-beep.github.io/Brillea-beauty",
+  "contactEmail": "PENDIENTE",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  },
+  "functions": {
+    "createCheckout": "",
+    "stripeWebhook": "",
+    "transferOrder": "",
+    "trackOrder": "",
+    "checkoutStatus": ""
+  },
+  "payments": {
+    "provider": "stripe",
+    "stripePublishableKey": "",
+    "paypalClientId": ""
+  },
+  "shipping": {
+    "flatRateInclVat": null,
+    "freeThresholdInclVat": null,
+    "note": "No hay tarifa de envío publicada por el proveedor. No se cobra un importe inventado."
+  }
+}
