@@ -1,0 +1,20 @@
+{
+  "note": "Ninguna promoción está activa. No hay temporizadores que se reinicien al entrar. Una promoción solo debe activarse con fecha real y con un descuento que siga dejando margen después de producto, envío, IVA y comisión.",
+  "promotions": [
+    {
+      "id": "lanzamiento-2026",
+      "name": "Lanzamiento",
+      "enabled": false,
+      "startsAt": "2026-12-01T00:00:00+01:00",
+      "endsAt": "2026-12-31T23:59:59+01:00",
+      "discountPercent": 0,
+      "reasonDisabled": "El margen bruto no está calculado porque falta el envío unitario y el precio de venta. Activar un descuento ahora sería inventar una oferta."
+    }
+  ],
+  "volumeRules": [],
+  "secondUnit": {
+    "enabled": false,
+    "discountPercent": 0,
+    "reasonDisabled": "La segunda unidad rebajada no se ofrece hasta conocer el coste completo de servir dos unidades."
+  }
+}

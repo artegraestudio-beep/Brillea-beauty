@@ -1,0 +1,530 @@
+{
+  "comentario": "Catálogo editable. Para añadir un producto, copia un objeto de products y cambia id, slug y textos. No inventes reseñas ni stock.",
+  "catalogStatus": "investigacion",
+  "researchedAt": "2026-12-04",
+  "currency": "EUR",
+  "vatRate": 0.21,
+  "purchasable": false,
+  "disclaimer": "Catálogo de investigación. Los costes salen de textos publicados por Coperma Boutique el 4 de diciembre de 2026. No hay precio de venta, stock propio, reseñas ni envío unitario. legalVerified es false en todos: no se ha visto persona responsable, CPNP, INCI ni etiqueta. Ningún producto está a la venta.",
+  "supplierSummary": {
+    "name": "Coperma Boutique",
+    "legalNamePublished": "Comercial de Perfumes y Maquillajes SL",
+    "url": "https://copermaboutique.es/brand/ddonna/",
+    "addressPublished": "C. Gerald Brenan, 19, Churriana, 29004 Málaga",
+    "phonePublished": "+34 655 288 566",
+    "phoneSource": "https://copermaboutique.es/mayorista/12238a (muro de acceso profesional, 4 dic 2026)",
+    "model": "Mayorista con pedido mínimo por pack. No es dropshipping de una unidad. Exige cuenta profesional y Modelo 036 o 037.",
+    "shippingPublished": null
+  },
+  "products": [
+    {
+      "id": "BB001",
+      "name": "Brillo Magic Kiss",
+      "slug": "brillo-magic-kiss",
+      "category": "Maquillaje",
+      "subcategory": "Labios",
+      "supplierProductName": "12238A BRILLO DE LABIOS 24H MAGIC KISS",
+      "shortDescription": "Brillo de labios en pack de 24 y seis tonos, según la ficha mayorista. Todavía no está a la venta.",
+      "description": "Surtido de brillo de labios Magic Kiss, referencia 12238A, marca D'Donna en el mayorista Coperma. El extracto público habla de 24 unidades, 6 tonos y 4 unidades por tono. No hemos visto la lista INCI, la etiqueta, una foto propia ni una prueba de la duración que anuncia el nombre comercial del proveedor. Por eso no repetimos «24 horas» como promesa de BRILLÉA.",
+      "problem": "Quien busca un brillo de labios fácil de enseñar en un vídeo corto necesita un formato pequeño, con color y sin un precio de marca de lujo. Este candidato encaja en ese uso solo si la documentación cosmética y el envío se confirman.",
+      "audience": "Personas en España interesadas en gloss, una categoría que la prensa de belleza volvió a destacar en 2026. No tenemos clientes propios ni datos de audiencia de este producto.",
+      "benefits": [
+        "Formato pequeño y ligero, apto para enseñar el color en un plano corto.",
+        "Seis tonos en el mismo pack, útiles para contenido de swatches si el mayorista los sirve juntos."
+      ],
+      "features": [
+        "Referencia mayorista 12238A.",
+        "Pack de 24 unidades. No consta venta de una sola unidad.",
+        "6 tonos, 4 unidades de cada uno, según el extracto. Los nombres de los tonos no están publicados."
+      ],
+      "howToUse": "El proveedor no publica el modo de empleo en el texto que pudimos leer. No inventamos una instrucción de fabricante. En general, un brillo de labios se aplica sobre los labios limpios con su aplicador. Comprueba la etiqueta real antes de explicarlo en la ficha de venta.",
+      "variants": [
+        {
+          "id": "surtido-6",
+          "name": "Surtido de 6 tonos",
+          "note": "Los nombres de tono no figuran en la fuente. No se han inventado."
+        }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/mayorista/12238a",
+        "productId": "12238A",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 0.58,
+        "packSize": 24,
+        "packPriceExVat": 13.92,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título indexado «0.58€*24U» y precio de pack 13,92 EUR. 0,58 × 24 = 13,92. Consultado el 2026-12-04. La ficha directa pedía cuenta profesional y no mostró el precio.",
+        "priceConflicts": "El mismo extracto dice también «Precio/Unidad: 0,56€/unidad». No cuadra con 13,92. Se conserva 0,58 porque encaja con el pack indexado, y se deja constancia del conflicto. Hay que reconfirmarlo dentro de la cuenta mayorista."
+      },
+      "images": ["assets/products/BB001.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": true,
+      "stock": null,
+      "stockNote": "El extracto decía «In stock». No es stock de BRILLÉA y no se ha confirmado con sesión de mayorista.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Es un producto de labios, probablemente líquido o viscoso. No hay ficha de embalaje. Puede haber normas del transportista para líquidos; no están comprobadas.",
+      "weightGrams": null,
+      "deliveryNote": "El mayorista publica dirección en Málaga. El plazo hasta una casa en España no está publicado. No se copia un plazo de otro proveedor.",
+      "viralRationale": "El gloss es fácil de demostrar en 15 segundos (aplicación y tono). Vanitatis describió el regreso del gloss en España el 2 de octubre de 2026. Eso apoya la categoría, no las ventas de esta referencia.",
+      "sources": [
+        "https://copermaboutique.es/mayorista/12238a",
+        "https://www.vanitatis.elconfidencial.com/estilo/belleza/2026-10-02/adios-labial-mate-gloss-a-ser-la-gran-tendencia-de-labios-del-otono-2026_4433740/"
+      ],
+      "related": ["BB002", "BB003", "BB005"]
+    },
+    {
+      "id": "BB002",
+      "name": "Brillo Top Clear",
+      "slug": "brillo-top-clear",
+      "category": "Maquillaje",
+      "subcategory": "Labios",
+      "supplierProductName": "Top Clear Gloss 12239A",
+      "shortDescription": "Brillo transparente en pack de 24, referencia 12239A. Sin precio de venta y sin verificación legal.",
+      "description": "Top Clear Gloss de D'Donna, referencia 12239A, en Coperma. El extracto público indica un pack de 24 unidades a 0,55 € la unidad y 13,20 € el pack, impuestos de mayorista aparte. No hay INCI, foto propia ni prueba del acabado. El nombre sugiere un brillo transparente; no afirmamos efecto volumen ni duración.",
+      "problem": "Un brillo transparente sirve para quien quiere luz en el labio sin elegir un tono. Solo es viable si la etiqueta europea y el coste de hacerlo llegar cuadran.",
+      "audience": "Público en España que usa gloss como acabado, no como tratamiento. Sin datos propios de clientes.",
+      "benefits": [
+        "Un solo acabado, más simple de explicar que un surtido de tonos.",
+        "Unidad ligera dentro de un pack mayorista."
+      ],
+      "features": [
+        "Referencia 12239A.",
+        "Pack de 24.",
+        "Marca publicada: D'Donna."
+      ],
+      "howToUse": "Sin modo de empleo publicado en la fuente consultada. No se redacta una instrucción que parezca del laboratorio.",
+      "variants": [
+        { "id": "transparente", "name": "Transparente", "note": "El nombre del producto indica un gloss clear. No hay carta de tonos en la fuente." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/mayorista/12239a",
+        "productId": "12239A",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 0.55,
+        "packSize": 24,
+        "packPriceExVat": 13.2,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título «0.55€*24U» y precio indexado 13,2 EUR. 0,55 × 24 = 13,20. Consultado el 2026-12-04. La ficha directa no se pudo abrir sin cuenta profesional.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB002.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": false,
+      "stock": null,
+      "stockNote": "Extracto «In stock». No es inventario de esta tienda.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Producto de labios. Embalaje y restricciones de líquidos no comprobados.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado por Coperma en la fuente consultada.",
+      "viralRationale": "Un gloss transparente se enseña en un antes y un después de brillo, sin prometer un cambio del labio que no podamos demostrar. La tendencia de gloss citada en Vanitatis (2 oct 2026) es de categoría, no de esta referencia.",
+      "sources": [
+        "https://copermaboutique.es/mayorista/12239a",
+        "https://www.vanitatis.elconfidencial.com/estilo/belleza/2026-10-02/adios-labial-mate-gloss-a-ser-la-gran-tendencia-de-labios-del-otono-2026_4433740/"
+      ],
+      "related": ["BB001", "BB005", "BB006"]
+    },
+    {
+      "id": "BB003",
+      "name": "Colorete Shake Your Style",
+      "slug": "colorete-shake-your-style",
+      "category": "Maquillaje",
+      "subcategory": "Rostro",
+      "supplierProductName": "BLUSH Shake Your Style COLORETE 13327B",
+      "shortDescription": "Colorete D'Donna en pack de 24. El tono concreto no está publicado. No está a la venta.",
+      "description": "Colorete Shake Your Style, referencia 13327B, marca D'Donna. El extracto indica 0,72 € por unidad y 17,28 € el pack de 24, sin IVA de mayorista. No dice si es polvo, crema o líquido, ni los tonos. La prensa española de 2026 habla mucho del colorete, sobre todo en texturas que se funden; no podemos atribuir esa textura a esta referencia sin verla.",
+      "problem": "El colorete es un producto visual: se entiende en un vídeo de tres segundos. Esta referencia solo pasa a la tienda si vemos el formato, el tono y la documentación.",
+      "audience": "Personas que buscan color en la mejilla, un gesto que Vogue España describió como tendencia el 26 de marzo de 2026. Sin clientes propios.",
+      "benefits": [
+        "Categoría fácil de mostrar en vídeo si el producto tiene color visible.",
+        "Coste unitario mayorista publicado por debajo de 1 €, antes de envío e impuestos."
+      ],
+      "features": [
+        "Referencia 13327B.",
+        "Pack de 24 unidades.",
+        "Formato (polvo, crema o líquido) no publicado en el extracto."
+      ],
+      "howToUse": "Sin instrucciones del fabricante en la fuente. No se indica brocha, dedo ni cantidad.",
+      "variants": [
+        { "id": "pack-24", "name": "Pack de 24", "note": "Tonos no publicados. No se han puesto nombres de color." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/mayorista/13327b",
+        "productId": "13327B",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 0.72,
+        "packSize": 24,
+        "packPriceExVat": 17.28,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título «0.72€*24uds» y precio indexado 17,28 EUR. 0,72 × 24 = 17,28. Consultado el 2026-12-04. Ficha directa bloqueada sin cuenta profesional.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB003.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": true,
+      "stock": null,
+      "stockNote": "Extracto «In stock». No es inventario de esta tienda.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Polvo prensado, si lo fuera, puede partirse. El formato no está confirmado, así que la fragilidad queda sin verificar.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado.",
+      "viralRationale": "Vogue España (26 mar 2026) documenta el momento del colorete y cita el auge de texturas en crema y líquidas, con ejemplos de otras marcas. Sephora España muestra coloretes líquidos de otras firmas en su página de tendencias. Nada de eso es una venta ni una reseña de la referencia 13327B.",
+      "sources": [
+        "https://copermaboutique.es/mayorista/13327b",
+        "https://www.vogue.es/articulos/compras-mejores-coloretes",
+        "https://www.sephora.es/maquillaje-look-inspiracion/"
+      ],
+      "related": ["BB001", "BB004", "BB006"]
+    },
+    {
+      "id": "BB004",
+      "name": "Paleta Nude Matte & Bright",
+      "slug": "paleta-nude-matte-bright",
+      "category": "Maquillaje",
+      "subcategory": "Ojos",
+      "supplierProductName": "EYESHADOW NUDE MATTE & BRIGHT 11145C",
+      "shortDescription": "Paleta de sombras nude, pack de 12. Tonos internos no detallados. No está a la venta.",
+      "description": "Paleta MATTE & BRIGHT BEAUTY NUDE de D'Donna, referencia 11145C. El extracto dice que el pack consultado es de 12 unidades y de un solo tono de paleta, a 1,45 € la unidad y 17,40 € el pack. No lista los colores de dentro ni el número de sombras. El nombre encaja con looks nude, que son parte de la identidad visual de BRILLÉA, pero el producto no está verificado.",
+      "problem": "Una paleta nude permite varios looks con un solo objeto y se entiende en cámara. Hace falta ver el surtido real y la etiqueta antes de venderla.",
+      "audience": "Quien busca sombras neutras para uso diario. Sin datos propios.",
+      "benefits": [
+        "Un objeto, varios posibles acabados, si la paleta trae más de un color.",
+        "El nombre publicado ya comunica nude, mate y brillo, sin que añadamos atributos."
+      ],
+      "features": [
+        "Referencia 11145C.",
+        "Pack de 12 en el precio indexado.",
+        "La ficha dice «1 tono (12 unidades)»: se interpreta como una sola versión de paleta, no como una sola sombra. Hay que confirmarlo."
+      ],
+      "howToUse": "Sin instrucciones publicadas. No se describen brochas ni técnica.",
+      "variants": [
+        { "id": "nude", "name": "Nude Matte & Bright", "note": "Única versión citada en el extracto. Colores interiores no publicados." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/mayorista/11145c",
+        "productId": "11145C",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 1.45,
+        "packSize": 12,
+        "packPriceExVat": 17.4,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título «1.45€*12uds» y precio indexado 17,4 EUR. 1,45 × 12 = 17,40. Consultado el 2026-12-04.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB004.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": true,
+      "stock": null,
+      "stockNote": "Extracto «In stock». No es inventario de esta tienda.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Una paleta con tapa puede agrietar las sombras si el polvo está prensado. No visto el envase.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado.",
+      "viralRationale": "Una paleta se enseña pasando el dedo o la brocha por cada sombra. Es contenido demostrable. No hay una cifra de demanda de esta referencia.",
+      "sources": ["https://copermaboutique.es/mayorista/11145c"],
+      "related": ["BB003", "BB005", "BB006"]
+    },
+    {
+      "id": "BB005",
+      "name": "Perfilador de ojos",
+      "slug": "perfilador-de-ojos",
+      "category": "Maquillaje",
+      "subcategory": "Ojos",
+      "supplierProductName": "PERFILADOR OJOS WATERPROOF SURTIDO",
+      "shortDescription": "Surtido de 48 perfiladores D'Donna. Siete tonos, con el negro más repetido. No está a la venta.",
+      "description": "Perfilador de ojos que el mayorista llama waterproof, referencia 11200A, marca D'Donna. Pack de 48: 12 unidades negras y 6 de cada uno de los otros seis tonos. Esos otros tonos no tienen nombre en el extracto. No comprobamos la resistencia al agua ni el trazado. No usamos «waterproof» como afirmación de BRILLÉA.",
+      "problem": "El lápiz de ojos es ligero, se combina con el brillo y se puede enseñar en un trazo. Sigue siendo un cosmético y necesita expediente.",
+      "audience": "Quien maquilla el ojo con una línea fina. Sin datos propios.",
+      "benefits": [
+        "Muy ligero y poco voluminoso.",
+        "El negro está identificado; el resto de tonos, no."
+      ],
+      "features": [
+        "Referencia 11200A.",
+        "Pack de 48 unidades.",
+        "7 tonos según el extracto: 12 negros y 6 de cada tono restante."
+      ],
+      "howToUse": "Sin instrucciones publicadas. No se afirma que sea resistente al agua.",
+      "variants": [
+        { "id": "negro", "name": "Negro", "note": "Único tono nombrado. 12 unidades en el pack de 48." },
+        { "id": "resto", "name": "Otros 6 tonos", "note": "Sin nombre publicado. 6 unidades por tono." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/mayorista/11200a",
+        "productId": "11200A",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 0.3,
+        "packSize": 48,
+        "packPriceExVat": 14.4,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título «0.30€*48UDS» y precio indexado 14,4 EUR. 0,30 × 48 = 14,40. Consultado el 2026-12-04.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB005.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": false,
+      "stock": null,
+      "stockNote": "Extracto «In stock». No es inventario de esta tienda.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Un lápiz de madera o plástico suele viajar bien. El material no está publicado.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado.",
+      "viralRationale": "Un trazo de ojo cabe en un vídeo de 15 segundos junto al brillo. No hay medición de audiencia de esta referencia.",
+      "sources": ["https://copermaboutique.es/mayorista/11200a"],
+      "related": ["BB002", "BB004", "BB001"]
+    },
+    {
+      "id": "BB006",
+      "name": "Esponja y brocha",
+      "slug": "esponja-y-brocha",
+      "category": "Accesorios",
+      "subcategory": "Utensilios",
+      "supplierProductName": "ESPONJA MAQUILLAJE + BROCHA 9233557",
+      "shortDescription": "Conjunto de esponja y brocha, pack de 12. No es un cosmético, pero tampoco está listo para venderse.",
+      "description": "Referencia 9233557 en Coperma: esponja de maquillaje con brocha, a 1,20 € la unidad y 14,40 € el pack de 12, según el extracto. El título no indica la marca. No es un producto cosmético del Reglamento 1223/2009, pero el Reglamento (UE) 2023/988 de seguridad general de los productos exige un operador económico en la Unión, trazabilidad y datos de contacto en la venta online. No hemos visto ficha de materiales ni de seguridad.",
+      "problem": "Aplicar base o corrector con esponja es un gesto muy reconocible en vídeo y el objeto no caduca como un cosmético. Aun así hay que identificar al fabricante y poder responder por el producto.",
+      "audience": "Quien ya tiene maquillaje y necesita un utensilio. Sin datos propios.",
+      "benefits": [
+        "No entra en el reglamento de cosméticos, lo que quita el CPNP, no la obligación de seguridad.",
+        "Se puede mostrar en uso sin prometer un efecto sobre la piel."
+      ],
+      "features": [
+        "Referencia 9233557.",
+        "Pack de 12.",
+        "Marca no indicada en el título indexado."
+      ],
+      "howToUse": "Sin instrucciones. Una esponja de maquillaje suele humedecerse y lavarse; no lo afirmamos de este modelo porque no hemos visto el material.",
+      "variants": [
+        { "id": "set", "name": "Set esponja y brocha", "note": "No hay colores publicados." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": null,
+        "url": "https://copermaboutique.es/mayorista/esponja-maquillaje-brocha-9233557_1-2e12uds",
+        "productId": "9233557",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 1.2,
+        "packSize": 12,
+        "packPriceExVat": 14.4,
+        "packPriceIsComputed": false,
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "extracto_de_buscador",
+        "priceSource": "Título «1.20€*12UDS» y precio indexado 14,4 EUR. 1,20 × 12 = 14,40. Consultado el 2026-12-04.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB006.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": false,
+      "stock": null,
+      "stockNote": "Extracto «In stock». No es inventario de esta tienda.",
+      "legalVerified": false,
+      "cosmeticProduct": false,
+      "regulation": "Reglamento (UE) 2023/988 (seguridad general de los productos)",
+      "purchasable": false,
+      "fragileNote": "Baja fragilidad aparente. Material no comprobado.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado.",
+      "viralRationale": "La esponja se entiende sin voz en off: se presiona y se difumina. CJdropshipping, en un artículo comercial propio del 3 de junio de 2025, cita los utensilios de belleza como nicho demostrable. Es una fuente del proveedor, no un estudio independiente, y no habla de esta referencia.",
+      "sources": [
+        "https://copermaboutique.es/mayorista/esponja-maquillaje-brocha-9233557_1-2e12uds",
+        "https://cjdropshipping.com/blogs/selling-strategies/Dropshipping-Beauty-Products--Best-Niches---Suppliers"
+      ],
+      "related": ["BB003", "BB004", "BB008"]
+    },
+    {
+      "id": "BB007",
+      "name": "Desmaquillante Gourmand",
+      "slug": "desmaquillante-gourmand",
+      "category": "Cuidado facial",
+      "subcategory": "Limpieza",
+      "supplierProductName": "10117C MAKE UP CLEASING GOURMAND 100ML",
+      "shortDescription": "Limpiador de maquillaje de 100 ml, pack de 12. Precio visto en el listado público. No está a la venta.",
+      "description": "En el listado público de D'Donna en Coperma, visto el 4 de diciembre de 2026 sin iniciar sesión, aparece «10117C MAKE UP CLEASING GOURMAND 100ML 1.20€*12UDS». El precio del pack no se mostraba: la página pedía iniciar sesión para ver precios, aunque el importe unitario va en el título. Son 100 ml, así que pesa más que un lápiz y es un líquido. No hay INCI ni afirmación de eficacia en nuestro texto. Se conserva la grafía CLEASING del proveedor solo en el nombre original.",
+      "problem": "Después del maquillaje hace falta retirarlo. Un envase de 100 ml se enseña peor en un sobre pequeño y el líquido complica el transporte. Sigue en el catálogo porque el precio se vio en una página abierta y cubre el hueco de cuidado facial de la marca.",
+      "audience": "Quien busca un paso de limpieza después del maquillaje. Sin datos propios.",
+      "benefits": [
+        "El precio unitario está en un listado que sí se pudo abrir.",
+        "Complementa a los productos de color si más adelante el expediente es válido."
+      ],
+      "features": [
+        "Referencia 10117C.",
+        "100 ml.",
+        "Pack de 12 unidades según el título.",
+        "Marca de la página: D'Donna."
+      ],
+      "howToUse": "Sin instrucciones publicadas en el listado. No se dice si se aclara con agua.",
+      "variants": [
+        { "id": "gourmand-100", "name": "Gourmand 100 ml", "note": "Única variante vista en el listado para esta referencia." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/brand/ddonna/",
+        "productId": "10117C",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 1.2,
+        "packSize": 12,
+        "packPriceExVat": null,
+        "packPriceIsComputed": true,
+        "packPriceComputedNote": "1,20 × 12 = 7,20 si el título describe el pack completo. El total no apareció en la página porque los precios de ficha exigían sesión. No se da el total por confirmado.",
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "titulo_en_listado_publico",
+        "priceSource": "Listado https://copermaboutique.es/brand/ddonna/ leído el 2026-12-04. El título incluye 1.20€*12UDS. Junto al producto, la página decía «Inicia sesión para ver precios».",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB007.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": false,
+      "stock": null,
+      "stockNote": "Sin dato de stock en el listado público.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009",
+      "purchasable": false,
+      "fragileNote": "Líquido de 100 ml. Más peso y más riesgo de fuga que el resto del catálogo. Normas de transporte no comprobadas.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado. El volumen hace menos atractivo el envío pieza a pieza; el mayorista vende packs.",
+      "viralRationale": "Un desmaquillante se demuestra con un disco o una toallita, pero el envase de 100 ml es menos inmediato que un gloss. Está aquí por encajar en cuidado facial y por tener un precio visto en página, no por una tendencia citada.",
+      "sources": ["https://copermaboutique.es/brand/ddonna/"],
+      "related": ["BB008", "BB006", "BB001"]
+    },
+    {
+      "id": "BB008",
+      "name": "Toallitas desmaquillantes Candy",
+      "slug": "toallitas-desmaquillantes-candy",
+      "category": "Cuidado facial",
+      "subcategory": "Limpieza",
+      "supplierProductName": "10125B MAKEUP REMOVER WIPE CANDY",
+      "shortDescription": "Toallitas desmaquillantes, 0,65 € por unidad de pack en el listado público. No están a la venta.",
+      "description": "En el mismo listado público de Coperma aparece «10125B MAKEUP REMOVER WIPE CANDY 0.65€*12UDS». No se mostró el total del pack sin iniciar sesión. No consta cuántas toallitas lleva cada unidad, ni el material, ni si el líquido de la toallita está notificado como cosmético. Se tratan como posible cosmético hasta ver la etiqueta.",
+      "problem": "Quitar el maquillaje fuera de casa es un uso fácil de contar. La ficha real tiene que decir qué lleva el paquete.",
+      "audience": "Quien quiere un desmaquillante de bolso. Sin datos propios.",
+      "benefits": [
+        "Más ligera que el envase de 100 ml.",
+        "Precio unitario leído en una página abierta."
+      ],
+      "features": [
+        "Referencia 10125B.",
+        "Pack de 12 según el título.",
+        "Número de toallitas por paquete: no publicado."
+      ],
+      "howToUse": "Sin instrucciones publicadas. No se afirma que valgan para la zona de los ojos.",
+      "variants": [
+        { "id": "candy", "name": "Candy", "note": "Nombre de la referencia. No se describe un aroma: no está publicado." }
+      ],
+      "supplier": {
+        "name": "Coperma Boutique",
+        "brand": "D'Donna",
+        "url": "https://copermaboutique.es/brand/ddonna/",
+        "productId": "10125B",
+        "cj": { "vid": null, "sku": null }
+      },
+      "pricing": {
+        "purchaseCostExVat": 0.65,
+        "packSize": 12,
+        "packPriceExVat": null,
+        "packPriceIsComputed": true,
+        "packPriceComputedNote": "0,65 × 12 = 7,80 si el asterisco del título es el pack. El total no se mostró sin sesión. No se confirma.",
+        "shippingCost": null,
+        "salePriceInclVat": null,
+        "marginPercent": null,
+        "currency": "EUR",
+        "evidence": "titulo_en_listado_publico",
+        "priceSource": "Listado https://copermaboutique.es/brand/ddonna/ leído el 2026-12-04. Título con 0.65€*12UDS. El botón de precio pedía inicio de sesión.",
+        "priceConflicts": null
+      },
+      "images": ["assets/products/BB008.svg"],
+      "imageKind": "placeholder",
+      "video": null,
+      "featured": true,
+      "stock": null,
+      "stockNote": "Sin dato de stock en el listado público.",
+      "legalVerified": false,
+      "cosmeticProduct": true,
+      "regulation": "Reglamento (CE) 1223/2009, pendiente de confirmar si el artículo se notifica como cosmético",
+      "purchasable": false,
+      "fragileNote": "Paquete flexible. Fragilidad baja si no contiene un líquido suelto. No visto.",
+      "weightGrams": null,
+      "deliveryNote": "Plazo no publicado.",
+      "viralRationale": "Una toallita que retira color es un demostrativo clásico. No hay cifra de ventas y no se promete que desmaquille a prueba de agua.",
+      "sources": ["https://copermaboutique.es/brand/ddonna/"],
+      "related": ["BB007", "BB006", "BB001"]
+    }
+  ]
+}

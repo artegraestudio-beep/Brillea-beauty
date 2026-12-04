@@ -1,0 +1,110 @@
+<!-- BRILLÉA BEAUTY. Puedes editar este archivo y subirlo a GitHub.
+     Guía: docs/EDITAR-CON-CHATGPT.md
+     Productos, precios y variantes: data/products.json (el JavaScript los vuelve a pintar).
+     Datos del titular: data/legal.json, en los textos marcados con data-legal.
+     Colores: assets/css/styles.css, bloque :root. No hay que compilar. -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caja | BRILLÉA BEAUTY</title>
+<meta name="description" content="Caja de BRILLÉA BEAUTY. El pago no está activo mientras la tienda siga en lanzamiento controlado.">
+<link rel="canonical" href="https://artegraestudio-beep.github.io/Brillea-beauty/pages/checkout.html">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fbf7f4">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="BRILLÉA BEAUTY">
+<meta property="og:title" content="Caja | BRILLÉA BEAUTY">
+<meta property="og:description" content="Caja de BRILLÉA BEAUTY. El pago no está activo mientras la tienda siga en lanzamiento controlado.">
+<meta property="og:url" content="https://artegraestudio-beep.github.io/Brillea-beauty/pages/checkout.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://artegraestudio-beep.github.io/Brillea-beauty/assets/icons/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Caja | BRILLÉA BEAUTY">
+<meta name="twitter:description" content="Caja de BRILLÉA BEAUTY. El pago no está activo mientras la tienda siga en lanzamiento controlado.">
+<meta name="twitter:image" content="https://artegraestudio-beep.github.io/Brillea-beauty/assets/icons/og.png">
+<link rel="icon" href="../assets/icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-root="../" data-page="checkout">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="nav">
+    <a class="logo" href="../index.html">BRILLÉA<small>BEAUTY</small></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menú</button>
+    <nav id="site-nav" aria-label="Principal">
+      <a href="../index.html">Inicio</a>
+      <a href="../pages/catalogo.html">Catálogo</a>
+      <a href="../pages/categorias.html">Categorías</a>
+      <a href="../pages/sobre-nosotros.html">La marca</a>
+      <a href="../pages/faq.html">Ayuda</a>
+    </nav>
+    <a class="bag" href="../pages/carrito.html">Bolsa <span data-cart-count>0</span></a>
+  </div>
+</header>
+<main id="contenido" class="page">
+  <p class="eyebrow">Caja</p>
+  <h1>Datos de envío</h1>
+  <div class="callout" data-checkout-notice></div>
+  <form class="form" data-checkout novalidate>
+    <p class="hp"><label>Sitio web <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
+    <div class="form-grid">
+      <label>Nombre y apellidos <input name="name" autocomplete="name" required maxlength="80"></label>
+      <label>Correo <input name="email" type="email" autocomplete="email" required maxlength="80"></label>
+      <label>Teléfono <input name="phone" type="tel" autocomplete="tel" required maxlength="20"></label>
+      <label>Código postal <input name="postalCode" inputmode="numeric" autocomplete="postal-code" required pattern="^(?:0[1-9]|[1-4][0-9]|5[0-2])[0-9]{3}$" maxlength="5"></label>
+      <label>Dirección <input name="address" autocomplete="address-line1" required maxlength="120"></label>
+      <label>Piso, puerta (opcional) <input name="address2" autocomplete="address-line2" maxlength="120"></label>
+      <label>Localidad <input name="city" autocomplete="address-level2" required maxlength="80"></label>
+      <label>Provincia <input name="province" list="provincias" autocomplete="address-level1" required maxlength="40"></label>
+    </div>
+    <datalist id="provincias"></datalist>
+    <label class="check"><input name="accept" type="checkbox" required> He leído las condiciones de venta, la información de desistimiento y que hoy la tienda no cobra este pedido.</label>
+    <label class="check"><input name="marketing" type="checkbox"> Quiero novedades por correo cuando exista un envío con mi consentimiento. No está premarcado.</label>
+    <button class="button" type="submit" data-pay disabled>Pagar de forma segura</button>
+    <p data-checkout-status role="status"></p>
+  </form>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="logo">BRILLÉA<small>BEAUTY</small></p>
+      <p>Tu belleza, tu luz.<br>España · después, la Unión Europea.<br>© <span data-year>2026</span> BRILLÉA BEAUTY · lanzamiento controlado</p>
+    </div>
+    <div>
+      <p><a href="../pages/envios.html">Envíos</a></p>
+      <p><a href="../pages/devoluciones.html">Devoluciones y desistimiento</a></p>
+      <p><a href="../pages/seguimiento.html">Seguimiento</a></p>
+      <p><a href="../pages/contacto.html">Contacto</a></p>
+    </div>
+    <div>
+      <p><a href="../pages/aviso-legal.html">Aviso legal</a></p>
+      <p><a href="../pages/privacidad.html">Privacidad</a></p>
+      <p><a href="../pages/cookies.html">Cookies</a></p>
+      <p><a href="../pages/terminos.html">Condiciones de venta</a></p>
+      <p><a href="../admin/">Gestión</a></p>
+    </div>
+  </div>
+</footer>
+<div class="cookie" data-cookie hidden>
+  <p>Guardamos la bolsa y la aceptación de este aviso en el almacenamiento de tu navegador. No hay cookies de analítica ni de publicidad. <a href="../pages/cookies.html">Política de cookies</a>.</p>
+  <button class="button" type="button" data-cookie-accept>Entendido</button>
+</div>
+<div class="drawer" data-drawer hidden>
+  <div class="drawer-panel" role="dialog" aria-labelledby="bag-title">
+    <div class="row">
+      <h2 id="bag-title">Tu bolsa</h2>
+      <button class="button button-quiet" type="button" data-close-bag>Cerrar</button>
+    </div>
+    <div data-drawer-items></div>
+    <p class="fine">La bolsa vive solo en este navegador. Guardar un producto no reserva stock ni crea un pedido.</p>
+    <a class="button" href="../pages/carrito.html">Ver la bolsa</a>
+  </div>
+</div>
+<p class="hp" data-live aria-live="polite"></p>
+<script type="module" src="../assets/js/site.js"></script>
+<script type="module" src="../assets/js/checkout.js"></script>
+</body>
+</html>
